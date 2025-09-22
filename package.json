@@ -1,0 +1,41 @@
+{
+  "name": "n8n-nodes-rabbitapp",
+  "version": "1.0.0",
+  "description": "An n8n node to handle webhooks from RabbitApp.",
+  "scripts": {
+    "prepublishOnly": "npm run build",
+    "build": "tsc"
+  },
+  "keywords": [
+    "n8n-nodes-rabbitapp",
+    "n8n",
+    "rabbitapp",
+    "webhook",
+    "trigger",
+    "community-node"
+  ],
+  "author": {
+    "name": "Your Name",
+    "email": "your_email@example.com"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/your-username/n8n-nodes-rabbitapp#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/your-username/n8n-nodes-rabbitapp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/n8n-nodes-rabbitapp/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "n8n-workflow": "^1.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  },
+  "main": "dist/RabbitWebhook.node.js",
+  "types": "dist/RabbitWebhook.node.d.ts"
+}
